@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-19T23:33:47.055618+00:00",
+  "generated_at": "2026-11-27T01:01:36.616437+00:00",
   "searches": [
     {
       "id": "studio_saint_denis",
@@ -8,25 +8,25 @@
       "property_type": "Studio",
       "url": "https://www.leboncoin.fr/recherche?category=10&text=NOT+t2+NOT+f2+NOT+t3+NOT+f3&locations=Saint-Denis__-20.905210884748794_55.475948319967685_7424_5000&price=min-800&furnished=1&owner_type=all&sort=time&order=desc&from=ms&sa=2026-04-27T05%3A32%3A29.251404Z",
       "kpis": {
-        "latest_count": 78,
-        "latest_date": "2026-11-19",
+        "latest_count": 77,
+        "latest_date": "2026-11-27",
         "delta_7d": {
-          "delta": 8,
-          "from": 70,
-          "to": 78
+          "delta": -1,
+          "from": 78,
+          "to": 77
         },
         "delta_30d": {
-          "delta": 11,
-          "from": 67,
-          "to": 78
+          "delta": 5,
+          "from": 72,
+          "to": 77
         },
-        "latest_median_price": 662,
-        "latest_average_price": 656,
+        "latest_median_price": 672,
+        "latest_average_price": 655,
         "price_sample_size": 30,
         "price_delta_30d": {
-          "delta": 24,
-          "from": 638,
-          "to": 662
+          "delta": 7,
+          "from": 665,
+          "to": 672
         },
         "success_rate_30d": 1.0,
         "last_failure": null
@@ -895,6 +895,18 @@
           "provider": "firecrawl",
           "error_category": "none",
           "error_message": null
+        },
+        {
+          "observed_at": "2026-11-27T00:59:34.559896+00:00",
+          "date": "2026-11-27",
+          "success": true,
+          "count": 77,
+          "median_price": 672,
+          "average_price": 655,
+          "price_sample_size": 30,
+          "provider": "firecrawl",
+          "error_category": "none",
+          "error_message": null
         }
       ]
     },
@@ -925,9 +937,9 @@
           "from": 898,
           "to": 882
         },
-        "success_rate_30d": 0.4,
+        "success_rate_30d": 0.2,
         "last_failure": {
-          "date": "2026-11-19",
+          "date": "2026-11-27",
           "category": "unknown",
           "message": "Internal Server Error: Failed to scrape. All scraping engines failed to retrieve content from this URL. Engines tried: [index, index;documents, fire-engine;chrome-cdp;stealth, fire-engine(retry);chrome-cdp;stealth, pdf, document, image]. This usually happens when: (1) The URL is invalid or the page doesn't exist (404), (2) The website is blocking automated access, (3) The website is down or unreachable, (4) The page requires authentication. Double check the URL is correct and accessible in a browser. If the issue persists, contact us at help@firecrawl.com with your request ID for investigation. - No additional error details provided."
         }
@@ -1520,6 +1532,18 @@
           "provider": "firecrawl",
           "error_category": "unknown",
           "error_message": "Internal Server Error: Failed to scrape. All scraping engines failed to retrieve content from this URL. Engines tried: [index, index;documents, fire-engine;chrome-cdp;stealth, fire-engine(retry);chrome-cdp;stealth, pdf, document, image]. This usually happens when: (1) The URL is invalid or the page doesn't exist (404), (2) The website is blocking automated access, (3) The website is down or unreachable, (4) The page requires authentication. Double check the URL is correct and accessible in a browser. If the issue persists, contact us at help@firecrawl.com with your request ID for investigation. - No additional error details provided."
+        },
+        {
+          "observed_at": "2026-11-27T00:59:41.252201+00:00",
+          "date": "2026-11-27",
+          "success": false,
+          "count": null,
+          "median_price": null,
+          "average_price": null,
+          "price_sample_size": null,
+          "provider": "firecrawl",
+          "error_category": "unknown",
+          "error_message": "Internal Server Error: Failed to scrape. All scraping engines failed to retrieve content from this URL. Engines tried: [index, index;documents, fire-engine;chrome-cdp;stealth, fire-engine(retry);chrome-cdp;stealth, pdf, document, image]. This usually happens when: (1) The URL is invalid or the page doesn't exist (404), (2) The website is blocking automated access, (3) The website is down or unreachable, (4) The page requires authentication. Double check the URL is correct and accessible in a browser. If the issue persists, contact us at help@firecrawl.com with your request ID for investigation. - No additional error details provided."
         }
       ]
     },
@@ -1550,9 +1574,9 @@
           "from": 1100,
           "to": 1193
         },
-        "success_rate_30d": 0.8,
+        "success_rate_30d": 0.6,
         "last_failure": {
-          "date": "2026-11-19",
+          "date": "2026-11-27",
           "category": "unknown",
           "message": "Internal Server Error: Failed to scrape. All scraping engines failed to retrieve content from this URL. Engines tried: [index, index;documents, fire-engine;chrome-cdp;stealth, fire-engine(retry);chrome-cdp;stealth, pdf, document, image]. This usually happens when: (1) The URL is invalid or the page doesn't exist (404), (2) The website is blocking automated access, (3) The website is down or unreachable, (4) The page requires authentication. Double check the URL is correct and accessible in a browser. If the issue persists, contact us at help@firecrawl.com with your request ID for investigation. - No additional error details provided."
         }
@@ -2373,11 +2397,33 @@
           "provider": "firecrawl",
           "error_category": "unknown",
           "error_message": "Internal Server Error: Failed to scrape. All scraping engines failed to retrieve content from this URL. Engines tried: [index, index;documents, fire-engine;chrome-cdp;stealth, fire-engine(retry);chrome-cdp;stealth, pdf, document, image]. This usually happens when: (1) The URL is invalid or the page doesn't exist (404), (2) The website is blocking automated access, (3) The website is down or unreachable, (4) The page requires authentication. Double check the URL is correct and accessible in a browser. If the issue persists, contact us at help@firecrawl.com with your request ID for investigation. - No additional error details provided."
+        },
+        {
+          "observed_at": "2026-11-27T01:00:50.119273+00:00",
+          "date": "2026-11-27",
+          "success": false,
+          "count": null,
+          "median_price": null,
+          "average_price": null,
+          "price_sample_size": null,
+          "provider": "firecrawl",
+          "error_category": "unknown",
+          "error_message": "Internal Server Error: Failed to scrape. All scraping engines failed to retrieve content from this URL. Engines tried: [index, index;documents, fire-engine;chrome-cdp;stealth, fire-engine(retry);chrome-cdp;stealth, pdf, document, image]. This usually happens when: (1) The URL is invalid or the page doesn't exist (404), (2) The website is blocking automated access, (3) The website is down or unreachable, (4) The page requires authentication. Double check the URL is correct and accessible in a browser. If the issue persists, contact us at help@firecrawl.com with your request ID for investigation. - No additional error details provided."
         }
       ]
     }
   ],
   "runs": [
+    {
+      "run_id": "4172139654a2",
+      "provider": "firecrawl",
+      "started_at": "2026-11-27T00:59:34.559746+00:00",
+      "status": "partial",
+      "error_message": "Internal Server Error: Failed to scrape. All scraping engines failed to retrieve content from this URL. Engines tried: [index, index;documents, fire-engine;chrome-cdp;stealth, fire-engine(retry);chrome-cdp;stealth, pdf, document, image]. This usually happens when: (1) The URL is invalid or the page doesn't exist (404), (2) The website is blocking automated access, (3) The website is down or unreachable, (4) The page requires authentication. Double check the URL is correct and accessible in a browser. If the issue persists, contact us at help@firecrawl.com with your request ID for investigation. - No additional error details provided.; Internal Server Error: Failed to scrape. All scraping engines failed to retrieve content from this URL. Engines tried: [index, index;documents, fire-engine;chrome-cdp;stealth, fire-engine(retry);chrome-cdp;stealth, pdf, document, image]. This usually happens when: (1) The URL is invalid or the page doesn't exist (404), (2) The website is blocking automated access, (3) The website is down or unreachable, (4) The page requires authentication. Double check the URL is correct and accessible in a browser. If the issue persists, contact us at help@firecrawl.com with your request ID for investigation. - No additional error details provided.",
+      "finished_at": "2026-11-27T01:01:36.093886+00:00",
+      "category": "unknown",
+      "duration_seconds": 122
+    },
     {
       "run_id": "57664f9e678c",
       "provider": "firecrawl",
@@ -2781,17 +2827,17 @@
   ],
   "health": {
     "success_rate_7d": 0.0,
-    "success_rate_30d": 0.4,
+    "success_rate_30d": 0.2,
     "category_counts_30d": {
-      "unknown": 3,
-      "none": 2
+      "unknown": 4,
+      "none": 1
     },
     "last_success_at": "2026-10-29T21:45:58.033500+00:00",
     "last_finished_status": "partial",
-    "last_productive_at": "2026-11-19T23:32:43.896280+00:00",
+    "last_productive_at": "2026-11-27T00:59:34.559746+00:00",
     "stale_days": 0,
     "is_stale": false,
     "stale_after_days": 10,
-    "total_runs": 45
+    "total_runs": 46
   }
 }

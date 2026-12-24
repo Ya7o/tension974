@@ -96,3 +96,5 @@
 {"error_message": null, "finished_at": "2026-12-11T08:30:39.969015+00:00", "provider": null, "run_id": "34fb1972ed2a", "started_at": null, "status": "success"}
 {"error_message": null, "finished_at": null, "provider": "firecrawl", "run_id": "f1d827ff12ba", "started_at": "2026-12-17T21:09:51.153938+00:00", "status": "running"}
 {"error_message": null, "finished_at": "2026-12-17T21:10:10.148502+00:00", "provider": null, "run_id": "f1d827ff12ba", "started_at": null, "status": "success"}
+{"error_message": null, "finished_at": null, "provider": "firecrawl", "run_id": "5449ef33f9a3", "started_at": "2026-12-24T21:57:11.629515+00:00", "status": "running"}
+{"error_message": null, "finished_at": "2026-12-24T21:58:02.160062+00:00", "provider": null, "run_id": "5449ef33f9a3", "started_at": null, "status": "success"}
